@@ -1,0 +1,3507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d09">
+<meta name="description" content="Taste of Lanka Ltd. - Sri Lankan Style Foods, Bakery Items, Cakes, Desserts & Beverages.">
+<title>Taste of Lanka Ltd. | Authentic Sri Lankan Flavours</title>
+
+<style>
+:root{
+    --bg:#0d0907;
+    --bg2:#160d09;
+    --card:#21140f;
+    --card2:#291912;
+    --gold:#d8a84e;
+    --gold2:#f1cf82;
+    --cream:#fff5df;
+    --muted:#b9aa97;
+    --white:#fffdf8;
+    --green:#25d366;
+    --border:rgba(216,168,78,.18);
+    --shadow:0 20px 60px rgba(0,0,0,.35);
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Georgia,"Times New Roman",serif;
+    background:
+        radial-gradient(circle at 10% 10%,rgba(216,168,78,.08),transparent 30%),
+        radial-gradient(circle at 90% 30%,rgba(145,68,30,.10),transparent 30%),
+        var(--bg);
+    color:var(--white);
+    overflow-x:hidden;
+}
+
+body:before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    z-index:9999;
+    opacity:.035;
+    background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.5'/%3E%3C/svg%3E");
+}
+
+a{
+    color:inherit;
+    text-decoration:none;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+button{
+    font-family:inherit;
+}
+
+::-webkit-scrollbar{
+    width:9px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0b0705;
+}
+
+::-webkit-scrollbar-thumb{
+    background:linear-gradient(var(--gold),#8e6021);
+    border-radius:20px;
+}
+
+/* TOP BAR */
+
+.topbar{
+    background:#090604;
+    border-bottom:1px solid rgba(216,168,78,.12);
+    padding:9px 20px;
+    font-family:Arial,sans-serif;
+    font-size:12px;
+    letter-spacing:.6px;
+    color:#cdbfae;
+}
+
+.topbar-inner{
+    max-width:1250px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+}
+
+.topbar span{
+    display:flex;
+    align-items:center;
+    gap:7px;
+}
+
+/* NAV */
+
+.navbar{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(13,9,7,.88);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border-bottom:1px solid var(--border);
+}
+
+.nav-inner{
+    max-width:1250px;
+    margin:auto;
+    min-height:82px;
+    padding:10px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:25px;
+}
+
+.brand{
+    display:flex;
+    align-items:center;
+    gap:13px;
+}
+
+.brand img{
+    width:57px;
+    height:57px;
+    object-fit:contain;
+    filter:drop-shadow(0 5px 15px rgba(216,168,78,.2));
+}
+
+.brand-text{
+    line-height:1.05;
+}
+
+.brand-text strong{
+    display:block;
+    font-size:22px;
+    color:var(--cream);
+    letter-spacing:.4px;
+}
+
+.brand-text small{
+    color:var(--gold);
+    font-family:Arial,sans-serif;
+    font-size:9px;
+    text-transform:uppercase;
+    letter-spacing:2.5px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:25px;
+    font-family:Arial,sans-serif;
+    font-size:13px;
+}
+
+.nav-links a{
+    color:#d7cbb9;
+    transition:.3s;
+    position:relative;
+}
+
+.nav-links a:after{
+    content:"";
+    position:absolute;
+    left:0;
+    bottom:-8px;
+    width:0;
+    height:1px;
+    background:var(--gold);
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:var(--gold2);
+}
+
+.nav-links a:hover:after{
+    width:100%;
+}
+
+.nav-actions{
+    display:flex;
+    gap:8px;
+}
+
+.icon-btn{
+    width:42px;
+    height:42px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    border:1px solid var(--border);
+    background:rgba(255,255,255,.03);
+    font-size:18px;
+    transition:.3s;
+}
+
+.icon-btn:hover{
+    transform:translateY(-3px);
+    border-color:var(--gold);
+    background:rgba(216,168,78,.08);
+}
+
+.mobile-menu{
+    display:none;
+}
+
+/* HERO */
+
+.hero{
+    min-height:650px;
+    position:relative;
+    display:flex;
+    align-items:center;
+    overflow:hidden;
+    border-bottom:1px solid var(--border);
+}
+
+.hero:before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:
+        linear-gradient(90deg,rgba(8,5,3,.96) 0%,rgba(8,5,3,.83) 43%,rgba(8,5,3,.35) 75%,rgba(8,5,3,.75) 100%),
+        radial-gradient(circle at 80% 50%,rgba(216,168,78,.13),transparent 35%);
+}
+
+.hero-content{
+    width:min(1250px,100%);
+    margin:auto;
+    padding:90px 20px;
+    position:relative;
+    z-index:2;
+}
+
+.hero-kicker{
+    color:var(--gold);
+    font-family:Arial,sans-serif;
+    text-transform:uppercase;
+    font-size:12px;
+    letter-spacing:4px;
+    margin-bottom:22px;
+    animation:fadeUp .9s ease both;
+}
+
+.hero h1{
+    max-width:760px;
+    font-size:clamp(48px,7vw,88px);
+    line-height:.93;
+    font-weight:500;
+    letter-spacing:-3px;
+    color:#fff9ea;
+    animation:fadeUp 1s .1s ease both;
+}
+
+.hero h1 span{
+    color:var(--gold2);
+    font-style:italic;
+}
+
+.hero-desc{
+    max-width:610px;
+    margin-top:28px;
+    color:#c9baa6;
+    font-family:Arial,sans-serif;
+    line-height:1.8;
+    font-size:15px;
+    animation:fadeUp 1s .2s ease both;
+}
+
+.hero-buttons{
+    margin-top:35px;
+    display:flex;
+    flex-wrap:wrap;
+    gap:12px;
+    animation:fadeUp 1s .3s ease both;
+}
+
+.btn{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    gap:9px;
+    min-height:48px;
+    padding:0 22px;
+    border-radius:50px;
+    font-family:Arial,sans-serif;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:.2px;
+    transition:.35s;
+    cursor:pointer;
+    border:none;
+}
+
+.btn-gold{
+    color:#21140a;
+    background:linear-gradient(135deg,#f2d28b,#b9852e);
+    box-shadow:0 10px 35px rgba(216,168,78,.18);
+}
+
+.btn-gold:hover{
+    transform:translateY(-4px);
+    box-shadow:0 16px 40px rgba(216,168,78,.3);
+}
+
+.btn-outline{
+    border:1px solid rgba(216,168,78,.4);
+    color:var(--cream);
+    background:rgba(255,255,255,.025);
+}
+
+.btn-outline:hover{
+    transform:translateY(-4px);
+    border-color:var(--gold);
+    background:rgba(216,168,78,.08);
+}
+
+.hero-orbit{
+    position:absolute;
+    right:7%;
+    top:50%;
+    transform:translateY(-50%);
+    width:390px;
+    height:390px;
+    border:1px solid rgba(216,168,78,.15);
+    border-radius:50%;
+    animation:rotateSlow 25s linear infinite;
+}
+
+.hero-orbit:before,
+.hero-orbit:after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    border:1px solid rgba(216,168,78,.09);
+}
+
+.hero-orbit:before{
+    inset:45px;
+}
+
+.hero-orbit:after{
+    inset:95px;
+}
+
+.hero-logo{
+    position:absolute;
+    right:11%;
+    top:50%;
+    transform:translateY(-50%);
+    width:270px;
+    height:270px;
+    object-fit:contain;
+    filter:drop-shadow(0 25px 50px rgba(0,0,0,.6));
+    animation:float 5s ease-in-out infinite;
+}
+
+/* SECTIONS */
+
+.section{
+    padding:100px 20px;
+}
+
+.section-inner{
+    max-width:1250px;
+    margin:auto;
+}
+
+.section-heading{
+    text-align:center;
+    margin-bottom:55px;
+}
+
+.eyebrow{
+    color:var(--gold);
+    font-family:Arial,sans-serif;
+    font-size:11px;
+    text-transform:uppercase;
+    letter-spacing:3px;
+    margin-bottom:13px;
+}
+
+.section-heading h2{
+    font-size:clamp(36px,5vw,58px);
+    font-weight:500;
+    color:var(--cream);
+}
+
+.section-heading p{
+    max-width:650px;
+    margin:15px auto 0;
+    color:var(--muted);
+    font-family:Arial,sans-serif;
+    font-size:14px;
+    line-height:1.7;
+}
+
+/* FEATURE STRIP */
+
+.features{
+    background:linear-gradient(90deg,#130b07,#1b100b,#130b07);
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+}
+
+.feature-grid{
+    max-width:1100px;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+.feature{
+    padding:30px;
+    text-align:center;
+    border-right:1px solid var(--border);
+}
+
+.feature:last-child{
+    border-right:0;
+}
+
+.feature-icon{
+    font-size:28px;
+    margin-bottom:12px;
+}
+
+.feature strong{
+    display:block;
+    color:var(--cream);
+    font-size:16px;
+    margin-bottom:7px;
+}
+
+.feature p{
+    color:#9f907e;
+    font-family:Arial,sans-serif;
+    font-size:12px;
+}
+
+/* SEARCH */
+
+.menu-tools{
+    display:flex;
+    justify-content:center;
+    gap:12px;
+    flex-wrap:wrap;
+    margin-bottom:35px;
+}
+
+.search{
+    width:min(420px,100%);
+    height:48px;
+    border-radius:50px;
+    border:1px solid var(--border);
+    background:rgba(255,255,255,.035);
+    color:white;
+    padding:0 20px;
+    outline:none;
+    font-family:Arial,sans-serif;
+    transition:.3s;
+}
+
+.search:focus{
+    border-color:var(--gold);
+    box-shadow:0 0 0 4px rgba(216,168,78,.06);
+}
+
+.filter{
+    height:48px;
+    padding:0 17px;
+    border-radius:50px;
+    border:1px solid var(--border);
+    background:rgba(255,255,255,.035);
+    color:#d8c9b5;
+    cursor:pointer;
+    font-family:Arial,sans-serif;
+    transition:.3s;
+}
+
+.filter:hover,
+.filter.active{
+    background:var(--gold);
+    color:#21140a;
+}
+
+/* CATEGORY */
+
+.menu-category{
+    margin-top:80px;
+}
+
+.category-title{
+    display:flex;
+    align-items:center;
+    gap:18px;
+    margin-bottom:28px;
+}
+
+.category-title h3{
+    color:var(--cream);
+    font-size:29px;
+    font-weight:500;
+}
+
+.category-title:after{
+    content:"";
+    flex:1;
+    height:1px;
+    background:linear-gradient(90deg,var(--border),transparent);
+}
+
+/* PRODUCT GRID */
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:20px;
+}
+
+.product{
+    position:relative;
+    overflow:hidden;
+    background:linear-gradient(145deg,#281810,#17100c);
+    border:1px solid rgba(216,168,78,.12);
+    border-radius:20px;
+    transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .45s;
+    opacity:0;
+    transform:translateY(25px);
+    animation:cardIn .7s ease forwards;
+}
+
+.product:hover{
+    transform:translateY(-9px);
+    border-color:rgba(216,168,78,.38);
+    box-shadow:var(--shadow);
+}
+
+.product-image{
+    position:relative;
+    height:235px;
+    overflow:hidden;
+    background:#120b08;
+}
+
+.product-image img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    transition:transform .7s cubic-bezier(.2,.8,.2,1);
+}
+
+.product:hover .product-image img{
+    transform:scale(1.07);
+}
+
+.product-image:after{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:linear-gradient(0deg,rgba(0,0,0,.35),transparent 50%);
+    pointer-events:none;
+}
+
+.product-body{
+    padding:18px;
+}
+
+.product-body h4{
+    font-size:18px;
+    font-weight:500;
+    color:#fff7e7;
+    min-height:45px;
+}
+
+.product-meta{
+    color:#a99a88;
+    font-family:Arial,sans-serif;
+    font-size:11px;
+    margin:6px 0 15px;
+    min-height:16px;
+}
+
+.order-btn{
+    width:100%;
+    height:40px;
+    border-radius:50px;
+    border:1px solid rgba(216,168,78,.3);
+    background:rgba(216,168,78,.06);
+    color:var(--gold2);
+    cursor:pointer;
+    font-family:Arial,sans-serif;
+    font-size:11px;
+    font-weight:bold;
+    letter-spacing:.4px;
+    transition:.3s;
+}
+
+.order-btn:hover{
+    background:linear-gradient(135deg,#f0cd7c,#b37d29);
+    color:#20130a;
+    border-color:transparent;
+}
+
+/* NOTE */
+
+.note{
+    margin-top:35px;
+    padding:18px 20px;
+    border-left:3px solid var(--gold);
+    background:rgba(216,168,78,.045);
+    color:#c4b39e;
+    font-family:Arial,sans-serif;
+    font-size:12px;
+    line-height:1.7;
+}
+
+/* GALLERY */
+
+.gallery-section{
+    background:
+        radial-gradient(circle at 50% 0,rgba(216,168,78,.08),transparent 35%),
+        #100a07;
+}
+
+.gallery{
+    columns:4 220px;
+    column-gap:15px;
+}
+
+.gallery-item{
+    position:relative;
+    overflow:hidden;
+    margin-bottom:15px;
+    break-inside:avoid;
+    border-radius:15px;
+    border:1px solid rgba(216,168,78,.1);
+    cursor:pointer;
+    background:#1a100c;
+}
+
+.gallery-item img{
+    width:100%;
+    height:auto;
+    transition:transform .6s ease,filter .6s ease;
+}
+
+.gallery-item:hover img{
+    transform:scale(1.06);
+    filter:brightness(.7);
+}
+
+.gallery-item span{
+    position:absolute;
+    left:12px;
+    bottom:12px;
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    background:rgba(0,0,0,.65);
+    border:1px solid rgba(255,255,255,.15);
+    opacity:0;
+    transition:.3s;
+}
+
+.gallery-item:hover span{
+    opacity:1;
+}
+
+/* ABOUT */
+
+.about{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:center;
+}
+
+.about-logo{
+    min-height:450px;
+    border:1px solid var(--border);
+    border-radius:28px;
+    background:
+        radial-gradient(circle,rgba(216,168,78,.09),transparent 60%),
+        #170d09;
+    display:grid;
+    place-items:center;
+    position:relative;
+    overflow:hidden;
+}
+
+.about-logo:before{
+    content:"";
+    position:absolute;
+    width:330px;
+    height:330px;
+    border:1px solid rgba(216,168,78,.13);
+    border-radius:50%;
+}
+
+.about-logo img{
+    width:260px;
+    max-width:70%;
+    position:relative;
+    filter:drop-shadow(0 25px 40px rgba(0,0,0,.5));
+}
+
+.about-text .eyebrow{
+    margin-bottom:12px;
+}
+
+.about-text h2{
+    font-size:clamp(38px,5vw,62px);
+    font-weight:500;
+    color:var(--cream);
+    line-height:1;
+    margin-bottom:25px;
+}
+
+.about-text p{
+    color:#b5a693;
+    font-family:Arial,sans-serif;
+    line-height:1.9;
+    font-size:14px;
+    margin-bottom:18px;
+}
+
+.location-box{
+    margin-top:28px;
+    padding:20px;
+    border:1px solid var(--border);
+    border-radius:16px;
+    background:rgba(255,255,255,.025);
+    font-family:Arial,sans-serif;
+}
+
+.location-box strong{
+    color:var(--gold2);
+    display:block;
+    margin-bottom:6px;
+}
+
+.location-box span{
+    color:#b7aa98;
+    font-size:13px;
+}
+
+/* CONTACT */
+
+.contact{
+    text-align:center;
+    padding:110px 20px;
+    background:
+        radial-gradient(circle at center,rgba(216,168,78,.1),transparent 40%),
+        #120a07;
+    border-top:1px solid var(--border);
+    border-bottom:1px solid var(--border);
+}
+
+.contact h2{
+    font-size:clamp(40px,6vw,72px);
+    color:var(--cream);
+    font-weight:500;
+}
+
+.contact p{
+    max-width:620px;
+    margin:17px auto 30px;
+    color:#aa9b88;
+    font-family:Arial,sans-serif;
+    line-height:1.7;
+}
+
+.contact-buttons{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:12px;
+}
+
+/* FOOTER */
+
+footer{
+    padding:45px 20px 30px;
+    background:#080503;
+}
+
+.footer-inner{
+    max-width:1250px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:25px;
+}
+
+.footer-brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+
+.footer-brand img{
+    width:48px;
+    height:48px;
+    object-fit:contain;
+}
+
+.footer-brand strong{
+    display:block;
+    color:#eee3d1;
+}
+
+.footer-brand small{
+    color:#786a5a;
+    font-family:Arial,sans-serif;
+    font-size:10px;
+}
+
+.socials{
+    display:flex;
+    gap:10px;
+}
+
+.social{
+    width:44px;
+    height:44px;
+    border-radius:50%;
+    border:1px solid var(--border);
+    display:grid;
+    place-items:center;
+    transition:.3s;
+}
+
+.social:hover{
+    transform:translateY(-4px);
+    border-color:var(--gold);
+}
+
+.copyright{
+    max-width:1250px;
+    margin:35px auto 0;
+    padding-top:20px;
+    border-top:1px solid rgba(255,255,255,.06);
+    color:#63584c;
+    font-family:Arial,sans-serif;
+    font-size:10px;
+    text-align:center;
+}
+
+/* FLOATING WHATSAPP */
+
+.whatsapp-float{
+    position:fixed;
+    right:22px;
+    bottom:22px;
+    width:62px;
+    height:62px;
+    border-radius:50%;
+    background:#25d366;
+    color:white;
+    display:grid;
+    place-items:center;
+    z-index:2000;
+    font-size:30px;
+    box-shadow:0 10px 35px rgba(37,211,102,.28);
+    animation:pulse 2.2s infinite;
+    transition:.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.08);
+}
+
+/* MODAL */
+
+.modal{
+    position:fixed;
+    inset:0;
+    z-index:5000;
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+    background:rgba(0,0,0,.78);
+    backdrop-filter:blur(10px);
+}
+
+.modal.show{
+    display:flex;
+    animation:fadeIn .25s ease;
+}
+
+.modal-box{
+    width:min(500px,100%);
+    background:linear-gradient(145deg,#281810,#130c08);
+    border:1px solid rgba(216,168,78,.3);
+    border-radius:24px;
+    padding:28px;
+    box-shadow:0 30px 100px rgba(0,0,0,.7);
+    animation:modalIn .35s ease;
+}
+
+.modal-top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:22px;
+}
+
+.modal-top h3{
+    color:var(--cream);
+    font-size:25px;
+    font-weight:500;
+}
+
+.close{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    border:1px solid var(--border);
+    background:transparent;
+    color:#d9cbb8;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.modal-product{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:22px;
+    padding:12px;
+    border-radius:15px;
+    background:rgba(255,255,255,.03);
+}
+
+.modal-product img{
+    width:75px;
+    height:65px;
+    object-fit:cover;
+    border-radius:10px;
+}
+
+.modal-product strong{
+    color:#fff1d6;
+}
+
+.modal-product small{
+    display:block;
+    color:#958675;
+    font-family:Arial,sans-serif;
+    margin-top:4px;
+}
+
+.form-label{
+    color:#bcae9c;
+    font-family:Arial,sans-serif;
+    font-size:11px;
+    display:block;
+    margin-bottom:7px;
+}
+
+.qty{
+    width:100%;
+    height:46px;
+    background:rgba(255,255,255,.04);
+    border:1px solid var(--border);
+    border-radius:12px;
+    color:white;
+    padding:0 15px;
+    outline:none;
+    margin-bottom:18px;
+}
+
+.modal-send{
+    width:100%;
+}
+
+/* LIGHTBOX */
+
+.lightbox{
+    position:fixed;
+    inset:0;
+    z-index:6000;
+    background:rgba(0,0,0,.94);
+    display:none;
+    align-items:center;
+    justify-content:center;
+    padding:25px;
+}
+
+.lightbox.show{
+    display:flex;
+}
+
+.lightbox img{
+    max-width:95vw;
+    max-height:90vh;
+    object-fit:contain;
+    border-radius:8px;
+    box-shadow:0 30px 100px rgba(0,0,0,.8);
+    animation:zoomIn .35s ease;
+}
+
+.lightbox-close{
+    position:absolute;
+    top:20px;
+    right:25px;
+    width:45px;
+    height:45px;
+    border-radius:50%;
+    border:1px solid rgba(255,255,255,.25);
+    background:rgba(0,0,0,.5);
+    color:white;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(25px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes cardIn{
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+@keyframes fadeIn{
+    from{opacity:0}
+    to{opacity:1}
+}
+
+@keyframes modalIn{
+    from{
+        opacity:0;
+        transform:translateY(20px) scale(.97);
+    }
+    to{
+        opacity:1;
+        transform:none;
+    }
+}
+
+@keyframes zoomIn{
+    from{
+        opacity:0;
+        transform:scale(.94);
+    }
+    to{
+        opacity:1;
+        transform:scale(1);
+    }
+}
+
+@keyframes float{
+    0%,100%{transform:translateY(-50%) translateY(0)}
+    50%{transform:translateY(-50%) translateY(-15px)}
+}
+
+@keyframes rotateSlow{
+    to{transform:translateY(-50%) rotate(360deg)}
+}
+
+@keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,.45)}
+    70%{box-shadow:0 0 0 18px rgba(37,211,102,0)}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1050px){
+
+    .products{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .hero-orbit{
+        right:-80px;
+        width:350px;
+        height:350px;
+    }
+
+    .hero-logo{
+        right:2%;
+        width:230px;
+        height:230px;
+    }
+}
+
+@media(max-width:800px){
+
+    .topbar-inner{
+        justify-content:center;
+    }
+
+    .topbar span:first-child{
+        display:none;
+    }
+
+    .nav-inner{
+        min-height:70px;
+    }
+
+    .nav-links{
+        display:none;
+    }
+
+    .mobile-menu{
+        display:flex;
+    }
+
+    .hero{
+        min-height:650px;
+    }
+
+    .hero:before{
+        background:
+            linear-gradient(90deg,rgba(8,5,3,.94),rgba(8,5,3,.65)),
+            radial-gradient(circle at 75% 40%,rgba(216,168,78,.15),transparent 35%);
+    }
+
+    .hero-content{
+        padding:80px 20px;
+    }
+
+    .hero-orbit{
+        right:-100px;
+        top:30%;
+        width:310px;
+        height:310px;
+        opacity:.7;
+    }
+
+    .hero-logo{
+        right:-10px;
+        top:31%;
+        width:210px;
+        height:210px;
+        opacity:.8;
+    }
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .about{
+        grid-template-columns:1fr;
+    }
+
+    .about-logo{
+        min-height:330px;
+    }
+
+    .feature-grid{
+        grid-template-columns:1fr;
+    }
+
+    .feature{
+        border-right:0;
+        border-bottom:1px solid var(--border);
+    }
+
+    .feature:last-child{
+        border-bottom:0;
+    }
+
+    .footer-inner{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+@media(max-width:500px){
+
+    .brand img{
+        width:48px;
+        height:48px;
+    }
+
+    .brand-text strong{
+        font-size:17px;
+    }
+
+    .brand-text small{
+        font-size:7px;
+        letter-spacing:1.8px;
+    }
+
+    .nav-actions .icon-btn:first-child{
+        display:none;
+    }
+
+    .hero h1{
+        font-size:50px;
+        letter-spacing:-2px;
+    }
+
+    .hero-desc{
+        font-size:13px;
+    }
+
+    .section{
+        padding:70px 15px;
+    }
+
+    .products{
+        grid-template-columns:1fr;
+        gap:16px;
+    }
+
+    .product-image{
+        height:260px;
+    }
+
+    .category-title h3{
+        font-size:24px;
+    }
+
+    .gallery{
+        columns:2 145px;
+        column-gap:8px;
+    }
+
+    .gallery-item{
+        margin-bottom:8px;
+        border-radius:10px;
+    }
+
+    .contact{
+        padding:80px 18px;
+    }
+
+    .whatsapp-float{
+        width:55px;
+        height:55px;
+        right:15px;
+        bottom:15px;
+        font-size:26px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+
+    *,
+
+    *:before,
+
+    *:after{
+        animation-duration:.01ms!important;
+        animation-iteration-count:1!important;
+        scroll-behavior:auto!important;
+        transition-duration:.01ms!important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="topbar">
+    <div class="topbar-inner">
+        <span>📍 Eriku, Morobe Province, Papua New Guinea</span>
+        <span>🇱🇰 Authentic Sri Lankan Flavours</span>
+    </div>
+</div>
+
+
+<!-- NAVIGATION -->
+
+<nav class="navbar">
+
+    <div class="nav-inner">
+
+        <a href="#home" class="brand">
+
+            <img
+                src="https://i.postimg.cc/fW0XF54c/BG-REMOVED.png"
+                alt="Taste of Lanka Ltd Logo">
+
+            <div class="brand-text">
+
+                <strong>Taste of Lanka</strong>
+
+                <small>Authentic Sri Lankan Cuisine</small>
+
+            </div>
+
+        </a>
+
+
+        <div class="nav-links">
+
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#cakes">Cakes</a>
+            <a href="#gallery">Gallery</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+
+        <div class="nav-actions">
+
+            <a
+                class="icon-btn"
+                href="https://www.facebook.com/profile.php?id=61560267626996"
+                target="_blank"
+                title="Facebook">
+                f
+            </a>
+
+            <a
+                class="icon-btn"
+                href="https://wa.me/67581785859"
+                target="_blank"
+                title="WhatsApp">
+                ◉
+            </a>
+
+        </div>
+
+
+        <div class="mobile-menu">
+
+            <a class="icon-btn" href="#menu">☰</a>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-orbit"></div>
+
+    <img
+        class="hero-logo"
+        src="https://i.postimg.cc/fW0XF54c/BG-REMOVED.png"
+        alt="Taste of Lanka">
+
+    <div class="hero-content">
+
+        <div class="hero-kicker">
+            Taste • Tradition • Passion
+        </div>
+
+        <h1>
+            A Taste of <span>Sri Lanka</span>
+            in Every Bite.
+        </h1>
+
+        <p class="hero-desc">
+
+            From fragrant Sri Lankan rice and spicy kottu to freshly baked
+            savouries, beautiful cakes, desserts and refreshing beverages,
+            Taste of Lanka brings authentic flavours to your table.
+
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#menu" class="btn btn-gold">
+                Explore Our Menu ↓
+            </a>
+
+            <a
+                href="https://wa.me/67581785859?text=Hello%20Taste%20of%20Lanka%2C%20I%20would%20like%20to%20make%20an%20order."
+                target="_blank"
+                class="btn btn-outline">
+
+                💬 Order on WhatsApp
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURES -->
+
+<section class="features">
+
+    <div class="feature-grid">
+
+        <div class="feature">
+
+            <div class="feature-icon">🍛</div>
+
+            <strong>Authentic Sri Lankan</strong>
+
+            <p>
+                Traditional flavours prepared with care.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">🎂</div>
+
+            <strong>Freshly Baked</strong>
+
+            <p>
+                Cakes, cupcakes and bakery favourites.
+            </p>
+
+        </div>
+
+
+        <div class="feature">
+
+            <div class="feature-icon">💬</div>
+
+            <strong>Easy WhatsApp Ordering</strong>
+
+            <p>
+                Choose your favourites and send your order directly.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- MENU -->
+
+<section class="section" id="menu">
+
+<div class="section-inner">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">
+            Our Menu
+        </div>
+
+        <h2>
+            Made to Crave.
+        </h2>
+
+        <p>
+
+            Explore our selection of Sri Lankan favourites, bakery items,
+            cakes, desserts and refreshing beverages.
+
+        </p>
+
+    </div>
+
+
+    <div class="menu-tools">
+
+        <input
+            id="searchBox"
+            class="search"
+            type="search"
+            placeholder="Search the menu...">
+
+
+        <button
+            class="filter active"
+            data-filter="all">
+            All
+        </button>
+
+
+        <button
+            class="filter"
+            data-filter="food">
+            Sri Lankan Food
+        </button>
+
+
+        <button
+            class="filter"
+            data-filter="bakery">
+            Bakery
+        </button>
+
+
+        <button
+            class="filter"
+            data-filter="cake">
+            Cakes
+        </button>
+
+
+        <button
+            class="filter"
+            data-filter="dessert">
+            Desserts
+        </button>
+
+
+        <button
+            class="filter"
+            data-filter="drink">
+            Beverages
+        </button>
+
+    </div>
+
+
+    <div id="menuContainer"></div>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section
+    class="section gallery-section"
+    id="gallery">
+
+<div class="section-inner">
+
+    <div class="section-heading">
+
+        <div class="eyebrow">
+            Visual Taste
+        </div>
+
+        <h2>
+            Our Gallery
+        </h2>
+
+        <p>
+
+            A glimpse into the flavours, creations and moments behind
+            Taste of Lanka.
+
+        </p>
+
+    </div>
+
+
+    <div
+        id="galleryContainer"
+        class="gallery">
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section
+    class="section"
+    id="about">
+
+<div class="section-inner">
+
+    <div class="about">
+
+        <div class="about-logo">
+
+            <img
+                src="https://i.postimg.cc/fW0XF54c/BG-REMOVED.png"
+                alt="Taste of Lanka Ltd">
+
+        </div>
+
+
+        <div class="about-text">
+
+            <div class="eyebrow">
+                Taste of Lanka Ltd.
+            </div>
+
+            <h2>
+                Where Sri Lankan flavour meets Papua New Guinea.
+            </h2>
+
+            <p>
+
+                Taste of Lanka Ltd. brings the warmth and character of
+                Sri Lankan food culture to Eriku, Morobe Province.
+
+            </p>
+
+            <p>
+
+                Our menu brings together traditional rice and curry,
+                kottu, hoppers, rolls, patties, cakes, cupcakes, desserts
+                and refreshing drinks.
+
+            </p>
+
+            <p>
+
+                Whether you are ordering for yourself, your family,
+                an event or a special celebration, we are here to make
+                every bite memorable.
+
+            </p>
+
+
+            <div class="location-box">
+
+                <strong>
+                    📍 Find Us
+                </strong>
+
+                <span>
+                    Eriku, Morobe Province, Papua New Guinea
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section
+    class="contact"
+    id="contact">
+
+    <div class="eyebrow">
+        Let's Talk
+    </div>
+
+    <h2>
+        Ready to Order?
+    </h2>
+
+    <p>
+
+        Send us a message on WhatsApp and tell us what you would like.
+        We'll get back to you with the details.
+
+    </p>
+
+
+    <div class="contact-buttons">
+
+        <a
+            href="https://wa.me/67581785859?text=Hello%20Taste%20of%20Lanka%2C%20I%20would%20like%20to%20place%20an%20order."
+            target="_blank"
+            class="btn btn-gold">
+
+            💬 WhatsApp Us
+
+        </a>
+
+
+        <a
+            href="https://www.facebook.com/profile.php?id=61560267626996"
+            target="_blank"
+            class="btn btn-outline">
+
+            f &nbsp; Like Us on Facebook
+
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    <div class="footer-inner">
+
+        <div class="footer-brand">
+
+            <img
+                src="https://i.postimg.cc/fW0XF54c/BG-REMOVED.png"
+                alt="Taste of Lanka Logo">
+
+            <div>
+
+                <strong>
+                    Taste of Lanka Ltd.
+                </strong>
+
+                <small>
+                    Authentic Sri Lankan Flavours
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <div class="socials">
+
+            <a
+                class="social"
+                href="https://www.facebook.com/profile.php?id=61560267626996"
+                target="_blank">
+                f
+            </a>
+
+            <a
+                class="social"
+                href="https://wa.me/67581785859"
+                target="_blank">
+                ◉
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="copyright">
+
+        © 2026 Taste of Lanka Ltd. •
+        Eriku, Morobe Province, Papua New Guinea
+
+    </div>
+
+</footer>
+
+
+<!-- FLOATING WHATSAPP -->
+
+<a
+    class="whatsapp-float"
+    href="https://wa.me/67581785859?text=Hello%20Taste%20of%20Lanka%2C%20I%20would%20like%20to%20make%20an%20order."
+    target="_blank"
+    title="Chat on WhatsApp">
+
+    ◉
+
+</a>
+
+
+<!-- ORDER MODAL -->
+
+<div
+    class="modal"
+    id="orderModal">
+
+    <div class="modal-box">
+
+        <div class="modal-top">
+
+            <h3>
+                Place Your Order
+            </h3>
+
+            <button
+                class="close"
+                onclick="closeOrder()">
+                ×
+            </button>
+
+        </div>
+
+
+        <div class="modal-product">
+
+            <img
+                id="modalImage"
+                src=""
+                alt="">
+
+            <div>
+
+                <strong
+                    id="modalName">
+                </strong>
+
+                <small
+                    id="modalCategory">
+                </small>
+
+            </div>
+
+        </div>
+
+
+        <label class="form-label">
+            Quantity / Packs
+        </label>
+
+
+        <input
+            id="quantity"
+            class="qty"
+            type="number"
+            min="1"
+            value="1"
+            placeholder="Enter quantity">
+
+
+        <button
+            class="btn btn-gold modal-send"
+            onclick="sendOrder()">
+
+            💬 Send Order to WhatsApp
+
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- LIGHTBOX -->
+
+<div
+    class="lightbox"
+    id="lightbox"
+    onclick="closeLightbox(event)">
+
+    <button class="lightbox-close">
+        ×
+    </button>
+
+    <img
+        id="lightboxImage"
+        src=""
+        alt="Gallery Image">
+
+</div>
+
+
+<script>
+
+/* =========================================================
+   WHATSAPP
+========================================================= */
+
+const WHATSAPP = "67581785859";
+
+let selectedProduct = "";
+let selectedCategory = "";
+let selectedImage = "";
+
+
+/* =========================================================
+   MENU DATA
+========================================================= */
+
+const menuData = [
+
+/* =========================================================
+   SRI LANKAN STYLE FOODS
+========================================================= */
+
+{
+    category:"Sri Lankan Style Foods",
+    type:"food",
+
+    items:[
+
+        [
+            "Jasmin Plain Rice",
+            "https://i.postimg.cc/Rhj4W8w8/JASMINE-PLAIN-RICE.jpg"
+        ],
+
+        [
+            "Basmathi Rice",
+            "https://i.postimg.cc/NFQPpxBb/BASMATI-Rice.jpg"
+        ],
+
+        [
+            "Egg Fried Rice",
+            "https://i.postimg.cc/MZDWxPcy/Egg-fried-rice.jpg"
+        ],
+
+        [
+            "Chicken Fried Rice",
+            "https://i.postimg.cc/rFsLT82c/Chicken-Fried-Rice.jpg"
+        ],
+
+        [
+            "Chicken Kottu",
+            "https://i.postimg.cc/Fs4DbpGq/chicken-kottu.jpg"
+        ],
+
+        [
+            "Egg Kottu",
+            "https://i.postimg.cc/brCrv3vL/egg-kottu.jpg"
+        ],
+
+        [
+            "Cheese Kottu",
+            "https://i.postimg.cc/ZRqhqZyz/cheese-kottu-2.jpg"
+        ],
+
+        [
+            "Vegetable Curry",
+            "https://i.postimg.cc/8z1GYhPj/vegetable-curry.jpg"
+        ],
+
+        [
+            "Dhal Curry",
+            "https://i.postimg.cc/GhjwvHPj/dhall-curry.jpg"
+        ],
+
+        [
+            "Chicken Curry",
+            "https://i.postimg.cc/QxhvNjL0/chicken-curry.jpg"
+        ],
+
+        [
+            "Fish Curry",
+            "https://i.postimg.cc/QdV4VtfJ/fish-curry.jpg"
+        ],
+
+        [
+            "Fish Ambulthiyal",
+            "https://i.postimg.cc/Pr5KFJsK/fish-ambul-tiyal.jpg"
+        ],
+
+        [
+            "Pork Curry",
+            "https://i.postimg.cc/J0GDZ9v2/pork-curry.jpg"
+        ],
+
+        [
+            "Lamb Curry",
+            "https://i.postimg.cc/2SwWpFQB/lamb-curry.jpg"
+        ],
+
+        [
+            "Brinjal Moju",
+            "https://i.pinimg.com/1200x/75/2b/f9/752bf94692e172d0abcf34dbffe7770a.jpg"
+        ],
+
+        [
+            "Coconut Sambal",
+            "https://i.pinimg.com/1200x/29/75/d6/2975d6a4f9e6963da24f773898eab7f3.jpg"
+        ],
+
+        [
+            "String Hoppers",
+            "https://i.pinimg.com/1200x/d7/77/0d/d7770dadf9870b87b2ca18bd93302a28.jpg"
+        ],
+
+        [
+            "Normal Hoppers",
+            "https://i.pinimg.com/1200x/b4/ae/6c/b4ae6c68f3eb4946c7ff04ee873fde69.jpg"
+        ],
+
+        [
+            "Egg Hoppers",
+            "https://i.pinimg.com/736x/67/e6/23/67e623da891e912a789fe20580d40a75.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   DESSERTS
+========================================================= */
+
+{
+    category:"Desserts",
+    type:"dessert",
+
+    items:[
+
+        [
+            "Mari Biscuits Pudding",
+            "https://i.pinimg.com/1200x/30/51/3e/30513efcf4b13cdf58f1330d8f9f88c5.jpg"
+        ],
+
+        [
+            "Watalappan",
+            "https://i.pinimg.com/736x/15/f1/b2/15f1b2c381bb24142939e4fc23c0717c.jpg"
+        ],
+
+        [
+            "Jelly",
+            "https://i.pinimg.com/1200x/c4/a9/7e/c4a97e12f29b70e3e20a24cb132bb57d.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   BAKED PATTIES
+========================================================= */
+
+{
+    category:"Baked Patties",
+    type:"bakery",
+
+    note:"Minimum Order 4 Packs",
+
+    items:[
+
+        [
+            "Vegetable Patties",
+            "https://i.pinimg.com/736x/b6/0c/dc/b60cdc80523d0681da135d8d511f02ca.jpg"
+        ],
+
+        [
+            "Tuna Patties",
+            "https://i.pinimg.com/236x/9b/b6/21/9bb6215ce0764fbb7f1f7752c65018f8.jpg"
+        ],
+
+        [
+            "Chicken Patties",
+            "https://i.pinimg.com/736x/c3/a5/c4/c3a5c41d245c2ac8113c4e5b565e6090.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   CUTLETS
+========================================================= */
+
+{
+    category:"Cutlets",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Vegetable Cutlet",
+            "https://i.pinimg.com/1200x/92/41/c5/9241c592c77574f1750bf33ddd5f258d.jpg"
+        ],
+
+        [
+            "Tuna Cutlet",
+            "https://i.pinimg.com/1200x/db/7b/4f/db7b4f4f27ee53facded22acd9a14eea.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   ROLLS
+========================================================= */
+
+{
+    category:"Rolls",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Vegetable Roll",
+            "https://i.pinimg.com/736x/67/a1/46/67a146a8ebd4d7373558e521f5d3a547.jpg"
+        ],
+
+        [
+            "Egg Roll",
+            "https://i.pinimg.com/1200x/35/ed/7a/35ed7a0f5efad033e4f290e1cbcd999e.jpg"
+        ],
+
+        [
+            "Cream Chicken Roll",
+            "https://i.pinimg.com/1200x/31/00/8d/31008d41b917f40279cc3f667580c139.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   RAINBOW SANDWICH
+========================================================= */
+
+{
+    category:"Rainbow Sandwich",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Vegetable Rainbow Sandwich",
+            "https://i.pinimg.com/1200x/5b/e5/85/5be585b7002a6a312327c3e8ae18b8c6.jpg"
+        ],
+
+        [
+            "Egg Rainbow Sandwich",
+            "https://i.pinimg.com/736x/76/0e/49/760e494adbb284d3e46aa56dc5950886.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   PUFF PASTRY
+========================================================= */
+
+{
+    category:"Puff Pastry",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Vegetable Puff Pastry",
+            "https://i.pinimg.com/1200x/a8/b6/07/a8b60756261c015d7116a2a9c09c55c3.jpg"
+        ],
+
+        [
+            "Tuna Puff Pastry",
+            "https://i.pinimg.com/1200x/62/84/e4/6284e4614cd3605a1a6c268c166fd57e.jpg"
+        ],
+
+        [
+            "Chicken Puff Pastry",
+            "https://i.pinimg.com/1200x/30/c7/56/30c75644623ac4b1ac5ee06acba5f9df.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   SUBMARINE
+========================================================= */
+
+{
+    category:"Submarine",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Chicken Sausage & Ketchup Submarine",
+            "https://i.pinimg.com/1200x/b0/1d/94/b01d94592b71fc8590d2ac143826e29c.jpg"
+        ],
+
+        [
+            "Tuna Submarine",
+            "https://i.pinimg.com/1200x/ba/6f/cb/ba6fcb772902b1345d417a95036f40ff.jpg"
+        ],
+
+        [
+            "Crispy Chicken Submarine",
+            "https://i.pinimg.com/736x/b8/8c/8a/b88c8ace75a718dbdf6d886df451cca4.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   HOT DOG
+========================================================= */
+
+{
+    category:"Hot Dog",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Chicken Sausage & Ketchup Hot Dog",
+            "https://i.pinimg.com/236x/13/fa/43/13fa4317043b8fe3f2a8c0b469149c03.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   BURGERS
+========================================================= */
+
+{
+    category:"Burgers",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Omelet Burger",
+            "https://i.pinimg.com/736x/25/53/f3/2553f36233ff17a273fd814a8a07fb1b.jpg"
+        ],
+
+        [
+            "Chicken Burger",
+            "https://i.pinimg.com/736x/4e/22/d6/4e22d673686714814e5ceab26a8499f5.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   SHAWARMA
+========================================================= */
+
+{
+    category:"Shawarma",
+    type:"bakery",
+
+    items:[
+
+        [
+            "Chicken Shawarma With Chips",
+            "https://i.pinimg.com/1200x/50/05/49/500549026b204243c8e5cf61cf6b864d.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   SRI LANKAN FAVOURITES
+========================================================= */
+
+{
+    category:"Sri Lankan Favourites",
+    type:"food",
+
+    note:"Minimum Order 4 Packs",
+
+    items:[
+
+        [
+            "Sri Lankan Vegetable Roti",
+            "https://i.pinimg.com/736x/f0/b4/5d/f0b45d29a64b92199532ea9ce3f5ede0.jpg"
+        ],
+
+        [
+            "Sri Lankan Fish Roti",
+            "https://i.pinimg.com/1200x/f6/7e/ca/f67eca32b23040abfb9a9230f092bd81.jpg"
+        ],
+
+        [
+            "Sri Lankan Fish Roti Special",
+            "https://i.pinimg.com/1200x/15/8d/24/158d241dd4e5411dfd835690d41eae0e.jpg"
+        ],
+
+        [
+            "Sri Lankan Fish Bun",
+            "https://i.pinimg.com/1200x/25/b5/30/25b530fedbbe25f63d551d09f6e80a93.jpg"
+        ],
+
+        [
+            "Sri Lankan Coconut Roti",
+            "https://i.pinimg.com/1200x/0e/f3/6e/0ef36e5a59efa27f0d162c46028bb9fa.jpg"
+        ],
+
+        [
+            "Sri Lankan Pan Cake",
+            "https://i.pinimg.com/1200x/dd/d3/c2/ddd3c24034aa848366bc051701d96598.jpg"
+        ],
+
+        [
+            "Sri Lankan Cream Bun",
+            "https://i.pinimg.com/1200x/51/75/3b/51753b75120a7d2c20953a19121f3949.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   SHEET CAKE WITHOUT ICING
+========================================================= */
+
+{
+    category:"Sheet Cake Pack • 1Kg • 20cm × 20cm • Without Icing",
+    type:"cake",
+
+    items:[
+
+        [
+            "Butter Cake",
+            "https://i.pinimg.com/1200x/ec/95/ed/ec95edb3faae0c97096f9cedd18fc027.jpg"
+        ],
+
+        [
+            "Ribbon Cake",
+            "https://i.pinimg.com/1200x/94/c4/36/94c436d3db1d250a1097c2e006cf8ca8.jpg"
+        ],
+
+        [
+            "Coffee Cake",
+            "https://i.pinimg.com/736x/cc/0b/5b/cc0b5b9aba6aa9fc7692d1612313ef9c.jpg"
+        ],
+
+        [
+            "Choco Cake",
+            "https://i.pinimg.com/1200x/fd/49/15/fd49150a45f56427ddc5da1da08861f4.jpg"
+        ],
+
+        [
+            "Strawberry Cake",
+            "https://i.pinimg.com/1200x/4f/63/86/4f638650de3b3d8e25a97e30ea61c744.jpg"
+        ],
+
+        [
+            "Date Cake",
+            "https://i.pinimg.com/736x/c1/ac/b8/c1acb88466e2acce51c90549d3a2c0d7.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   SHEET CAKE BUTTER ICING
+========================================================= */
+
+{
+    category:"Sheet Cake Pack • 1Kg • 20cm × 20cm • Butter Icing",
+    type:"cake",
+
+    items:[
+
+        [
+            "Butter Cake",
+            "https://i.pinimg.com/1200x/a4/6b/8c/a46b8c733642a1ac7523fdf6a904a94d.jpg"
+        ],
+
+        [
+            "Ribbon Cake",
+            "https://i.pinimg.com/1200x/77/2d/6c/772d6cd1046b17745f051e4352729954.jpg"
+        ],
+
+        [
+            "Coffee Cake",
+            "https://i.pinimg.com/1200x/b9/71/af/b971af3922554199b914c165b6cd7e19.jpg"
+        ],
+
+        [
+            "Choco Cake",
+            "https://i.pinimg.com/1200x/d5/46/97/d546977f0f5c867ca4adee6d4a3847a8.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   SHEET CAKE BUTTER ICING + EDIBLE PRINT
+========================================================= */
+
+{
+    category:"Sheet Cake Pack • 1Kg • 20cm × 20cm • Butter Icing + Edible Print",
+    type:"cake",
+
+    note:"Price will change according to the design.",
+
+    items:[
+
+        [
+            "Butter Cake",
+            "https://i.pinimg.com/1200x/1e/b1/44/1eb144f044ed886844b981aad1e2bc93.jpg"
+        ],
+
+        [
+            "Ribbon Cake",
+            "https://i.pinimg.com/1200x/df/f6/b2/dff6b20cf1c1828c31886685a68d0dbf.jpg"
+        ],
+
+        [
+            "Coffee Cake",
+            "https://i.pinimg.com/736x/11/e3/b7/11e3b7cf4d5eb898bb7698ab1261b597.jpg"
+        ],
+
+        [
+            "Choco Cake",
+            "https://i.pinimg.com/736x/05/63/03/0563032392ee3fa868956bf03c630eb8.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   ICING COVER CAKE 500G
+========================================================= */
+
+{
+    category:"Icing Cover Cake • 500g • 9cm × 14cm • Butter Icing",
+    type:"cake",
+
+    note:"Price will change according to the design.",
+
+    items:[
+
+        [
+            "Butter Cake",
+            "https://i.pinimg.com/736x/4f/31/b7/4f31b79c90c5c2acb0d561a3280466b7.jpg"
+        ],
+
+        [
+            "Ribbon Cake",
+            "https://i.pinimg.com/1200x/94/c4/36/94c436d3db1d250a1097c2e006cf8ca8.jpg"
+        ],
+
+        [
+            "Coffee Cake",
+            "https://i.pinimg.com/736x/60/df/69/60df690d3659b70c52d46a8b470da2f7.jpg"
+        ],
+
+        [
+            "Choco Cake",
+            "https://i.pinimg.com/1200x/42/84/62/428462e85859a3648b05b37a8681affd.jpg"
+        ],
+
+        [
+            "Pineapple Cake",
+            "https://i.pinimg.com/1200x/e1/2b/5a/e12b5ada849031f1e93caa3798aab401.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   ICING COVER CAKE 1KG
+========================================================= */
+
+{
+    category:"Icing Cover Cake • 1Kg • 18cm × 14cm • Butter Icing",
+    type:"cake",
+
+    note:"Price will change according to the design.",
+
+    items:[
+
+        [
+            "Butter Cake",
+            "https://i.pinimg.com/736x/4f/31/b7/4f31b79c90c5c2acb0d561a3280466b7.jpg"
+        ],
+
+        [
+            "Ribbon Cake",
+            "https://i.pinimg.com/1200x/94/c4/36/94c436d3db1d250a1097c2e006cf8ca8.jpg"
+        ],
+
+        [
+            "Coffee Cake",
+            "https://i.pinimg.com/736x/60/df/69/60df690d3659b70c52d46a8b470da2f7.jpg"
+        ],
+
+        [
+            "Choco Cake",
+            "https://i.pinimg.com/1200x/42/84/62/428462e85859a3648b05b37a8681affd.jpg"
+        ],
+
+        [
+            "Pineapple Cake",
+            "https://i.pinimg.com/1200x/e1/2b/5a/e12b5ada849031f1e93caa3798aab401.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   ICING COVER CAKE + EDIBLE PRINT
+========================================================= */
+
+{
+    category:"Icing Cover Cake • 1Kg • 20cm × 20cm • Butter Icing + Edible Print",
+    type:"cake",
+
+    note:"Price will change according to the design.",
+
+    items:[
+
+        [
+            "Butter Cake",
+            "https://i.pinimg.com/736x/4f/31/b7/4f31b79c90c5c2acb0d561a3280466b7.jpg"
+        ],
+
+        [
+            "Ribbon Cake",
+            "https://i.pinimg.com/1200x/94/c4/36/94c436d3db1d250a1097c2e006cf8ca8.jpg"
+        ],
+
+        [
+            "Coffee Cake",
+            "https://i.pinimg.com/736x/60/df/69/60df690d3659b70c52d46a8b470da2f7.jpg"
+        ],
+
+        [
+            "Choco Cake",
+            "https://i.pinimg.com/1200x/42/84/62/428462e85859a3648b05b37a8681affd.jpg"
+        ],
+
+        [
+            "Pineapple Cake",
+            "https://i.pinimg.com/1200x/e1/2b/5a/e12b5ada849031f1e93caa3798aab401.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   SPECIAL CAKES
+========================================================= */
+
+{
+    category:"Special Cakes",
+    type:"cake",
+
+    items:[
+
+        [
+            "Red Velvet Cake",
+            "https://i.pinimg.com/736x/d2/77/6d/d2776db48c372fdd2c6f1a5a8bf5f43d.jpg"
+        ],
+
+        [
+            "Chiffon Cake",
+            "https://i.pinimg.com/1200x/09/cd/40/09cd40cbc1deaa4880cdd5f9d0e1658b.jpg"
+        ],
+
+        [
+            "Pineapple Upside Down Cake",
+            "https://i.pinimg.com/1200x/13/fe/16/13fe16f2b330ca88f98ddc5c29123194.jpg"
+        ],
+
+        [
+            "Mix Fruit Cake",
+            "https://i.pinimg.com/1200x/fd/84/0f/fd840f7ffdfa57c01143a64b0675be3a.jpg"
+        ],
+
+        [
+            "Gateau Cake",
+            "https://i.pinimg.com/736x/34/58/d4/3458d452a52728481dfbb45ff8f11888.jpg"
+        ],
+
+        [
+            "Date Cake",
+            "https://i.pinimg.com/736x/c1/ac/b8/c1acb88466e2acce51c90549d3a2c0d7.jpg"
+        ],
+
+        [
+            "Coconut Cake",
+            "https://i.pinimg.com/1200x/8e/4b/92/8e4b926782123a13f62c7d4ee448dd3d.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   CUP CAKE PACK
+========================================================= */
+
+{
+    category:"Cup Cake Pack",
+    type:"cake",
+
+    note:"Minimum Order 6 Packs",
+
+    items:[
+
+        [
+            "Plain Butter Cup Cake",
+            "https://i.pinimg.com/736x/45/b1/db/45b1dbc511d8aa5bd179411bf07680be.jpg"
+        ],
+
+        [
+            "Plain Choco Cup Cake",
+            "https://i.pinimg.com/736x/ae/8d/6c/ae8d6cd80baed944f100f04b2c0a835c.jpg"
+        ],
+
+        [
+            "Butter Cup Cake with Butter Icing",
+            "https://i.pinimg.com/1200x/95/0a/0a/950a0a62dcebd0b0d9721751c7367d0e.jpg"
+        ],
+
+        [
+            "Choco Cup Cake with Butter Icing",
+            "https://i.pinimg.com/1200x/25/9f/5f/259f5f81c67001b5e968bc019fe7e2d0.jpg"
+        ],
+
+        [
+            "Butter Cup Cake with Butter Icing + Topper",
+            "https://i.pinimg.com/736x/e4/bb/bb/e4bbbbaeb71fcd65e1dda100bdf5751f.jpg"
+        ],
+
+        [
+            "Choco Cup Cake with Butter Icing + Topper",
+            "https://i.pinimg.com/736x/63/81/d6/6381d65f6946537af3dcd73d4d92a7aa.jpg"
+        ],
+
+        [
+            "Butter Cup Cake with Butter Icing + Edible Topper",
+            "https://i.pinimg.com/736x/2b/ce/2c/2bce2cec13fd1ce2774c6fb4bd1c9c8f.jpg"
+        ],
+
+        [
+            "Choco Cup Cake with Butter Icing + Edible Topper",
+            "https://i.pinimg.com/1200x/e5/5e/3d/e55e3d673bcaaacef5888da6a817fe31.jpg"
+        ]
+
+    ]
+},
+
+
+/* =========================================================
+   BEVERAGES
+========================================================= */
+
+{
+    category:"Beverage Pack",
+    type:"drink",
+
+    note:"Minimum Order 5 Packs",
+
+    items:[
+
+        [
+            "Lime",
+            "https://i.pinimg.com/736x/03/1a/a1/031aa16d435c8efd784c2947c639a439.jpg"
+        ],
+
+        [
+            "Pineapple",
+            "https://i.pinimg.com/1200x/e3/b8/3f/e3b83f71879737987ddf6f1961cdff47.jpg"
+        ],
+
+        [
+            "Orange",
+            "https://i.pinimg.com/736x/a8/79/d7/a879d79e378cf371a976f7eab074ff74.jpg"
+        ],
+
+        [
+            "Papaya",
+            "https://i.pinimg.com/1200x/80/ec/88/80ec8859d483ed79e2345c974308c47e.jpg"
+        ],
+
+        [
+            "Mix Fruit",
+            "https://i.pinimg.com/1200x/f9/27/9b/f9279b13a3ff310f00ed632c554724a6.jpg"
+        ],
+
+        [
+            "LLB",
+            "https://i.pinimg.com/736x/4e/bb/97/4ebb973e0db97cd21f1a1b72da9155a7.jpg"
+        ],
+
+        [
+            "Milkshake",
+            "https://i.pinimg.com/1200x/44/dd/86/44dd86032f90cc65fdd6e7b539f32f29.jpg"
+        ]
+
+    ]
+}
+
+];
+
+
+/* =========================================================
+   BUILD MENU
+========================================================= */
+
+const menuContainer =
+    document.getElementById("menuContainer");
+
+
+function buildMenu(filter="all",search=""){
+
+    menuContainer.innerHTML = "";
+
+    const query =
+        search.toLowerCase().trim();
+
+
+    menuData.forEach(
+        (section,sectionIndex)=>{
+
+        if(
+            filter !== "all" &&
+            section.type !== filter
+        ){
+            return;
+        }
+
+
+        const matchingItems =
+            section.items.filter(
+                item =>
+                    item[0]
+                        .toLowerCase()
+                        .includes(query)
+                    ||
+                    section.category
+                        .toLowerCase()
+                        .includes(query)
+            );
+
+
+        if(!matchingItems.length){
+            return;
+        }
+
+
+        const category =
+            document.createElement("div");
+
+        category.className =
+            "menu-category";
+
+
+        const title =
+            document.createElement("div");
+
+        title.className =
+            "category-title";
+
+
+        const h3 =
+            document.createElement("h3");
+
+        h3.textContent =
+            section.category;
+
+
+        title.appendChild(h3);
+
+        category.appendChild(title);
+
+
+        const grid =
+            document.createElement("div");
+
+        grid.className =
+            "products";
+
+
+        matchingItems.forEach(
+            (item,index)=>{
+
+            const product =
+                document.createElement("article");
+
+            product.className =
+                "product";
+
+            product.style.animationDelay =
+                `${index * 45}ms`;
+
+
+            const imageWrap =
+                document.createElement("div");
+
+            imageWrap.className =
+                "product-image";
+
+
+            const img =
+                document.createElement("img");
+
+            img.src = item[1];
+
+            img.alt = item[0];
+
+            img.loading = "lazy";
+
+            img.decoding = "async";
+
+
+            imageWrap.appendChild(img);
+
+
+            const body =
+                document.createElement("div");
+
+            body.className =
+                "product-body";
+
+
+            const name =
+                document.createElement("h4");
+
+            name.textContent =
+                item[0];
+
+
+            const meta =
+                document.createElement("div");
+
+            meta.className =
+                "product-meta";
+
+
+            if(section.type === "cake"){
+
+                meta.textContent =
+                    "Cake • Custom designs available";
+
+            }
+
+            else if(section.type === "drink"){
+
+                meta.textContent =
+                    "Refreshing beverage";
+
+            }
+
+            else if(section.type === "dessert"){
+
+                meta.textContent =
+                    "Sweet Sri Lankan dessert";
+
+            }
+
+            else{
+
+                meta.textContent =
+                    section.category;
+
+            }
+
+
+            const button =
+                document.createElement("button");
+
+            button.className =
+                "order-btn";
+
+            button.textContent =
+                "PLACE ORDER ON WHATSAPP";
+
+
+            button.onclick = ()=>{
+
+                openOrder(
+                    item[0],
+                    section.category,
+                    item[1]
+                );
+
+            };
+
+
+            body.appendChild(name);
+
+            body.appendChild(meta);
+
+            body.appendChild(button);
+
+
+            product.appendChild(imageWrap);
+
+            product.appendChild(body);
+
+
+            grid.appendChild(product);
+
+        });
+
+
+        category.appendChild(grid);
+
+
+        if(section.note){
+
+            const note =
+                document.createElement("div");
+
+            note.className =
+                "note";
+
+            note.innerHTML =
+                "ℹ️ " + section.note;
+
+            category.appendChild(note);
+
+        }
+
+
+        menuContainer.appendChild(category);
+
+    });
+
+
+    if(!menuContainer.children.length){
+
+        menuContainer.innerHTML = `
+
+            <div
+                style="
+                text-align:center;
+                padding:70px 20px;
+                color:#9f907e;
+                font-family:Arial,sans-serif;
+                ">
+
+                <div
+                    style="
+                    font-size:40px;
+                    margin-bottom:15px;
+                    ">
+                    🍽️
+                </div>
+
+                <h3
+                    style="
+                    color:#fff5df;
+                    margin-bottom:8px;
+                    ">
+                    No items found
+                </h3>
+
+                <p>
+                    Try another search or category.
+                </p>
+
+            </div>
+
+        `;
+
+    }
+
+}
+
+
+buildMenu();
+
+
+/* =========================================================
+   FILTERS
+========================================================= */
+
+document
+    .querySelectorAll(".filter")
+    .forEach(button=>{
+
+    button.addEventListener(
+        "click",
+        ()=>{
+
+        document
+            .querySelectorAll(".filter")
+            .forEach(b=>{
+                b.classList.remove("active");
+            });
+
+
+        button.classList.add("active");
+
+
+        buildMenu(
+
+            button.dataset.filter,
+
+            document
+                .getElementById("searchBox")
+                .value
+
+        );
+
+    });
+
+});
+
+
+document
+    .getElementById("searchBox")
+    .addEventListener(
+        "input",
+        function(){
+
+        const active =
+            document.querySelector(
+                ".filter.active"
+            );
+
+
+        buildMenu(
+
+            active
+                ? active.dataset.filter
+                : "all",
+
+            this.value
+
+        );
+
+    }
+);
+
+
+/* =========================================================
+   ORDER MODAL
+========================================================= */
+
+function openOrder(
+    name,
+    category,
+    image
+){
+
+    selectedProduct =
+        name;
+
+    selectedCategory =
+        category;
+
+    selectedImage =
+        image;
+
+
+    document
+        .getElementById("modalName")
+        .textContent =
+        name;
+
+
+    document
+        .getElementById("modalCategory")
+        .textContent =
+        category;
+
+
+    document
+        .getElementById("modalImage")
+        .src =
+        image;
+
+
+    document
+        .getElementById("quantity")
+        .value =
+        1;
+
+
+    document
+        .getElementById("orderModal")
+        .classList
+        .add("show");
+
+
+    document.body.style.overflow =
+        "hidden";
+
+}
+
+
+function closeOrder(){
+
+    document
+        .getElementById("orderModal")
+        .classList
+        .remove("show");
+
+
+    document.body.style.overflow =
+        "";
+
+}
+
+
+function sendOrder(){
+
+    let qty =
+        document
+            .getElementById("quantity")
+            .value;
+
+
+    if(!qty || qty < 1){
+        qty = 1;
+    }
+
+
+    const message =
+
+        "Hello Taste of Lanka Ltd.%0A%0A" +
+
+        "I would like to place an order.%0A%0A" +
+
+        "Item: " +
+        encodeURIComponent(
+            selectedProduct
+        ) +
+        "%0A" +
+
+        "Category: " +
+        encodeURIComponent(
+            selectedCategory
+        ) +
+        "%0A" +
+
+        "Quantity / Packs: " +
+        encodeURIComponent(
+            qty
+        ) +
+        "%0A%0A" +
+
+        "Please let me know the price and availability. Thank you!";
+
+
+    window.open(
+
+        "https://wa.me/" +
+        WHATSAPP +
+        "?text=" +
+        message,
+
+        "_blank"
+
+    );
+
+}
+
+
+/* =========================================================
+   CLOSE MODAL OUTSIDE
+========================================================= */
+
+document
+    .getElementById("orderModal")
+    .addEventListener(
+        "click",
+        function(e){
+
+        if(e.target === this){
+
+            closeOrder();
+
+        }
+
+    }
+);
+
+
+/* =========================================================
+   GALLERY
+========================================================= */
+
+const galleryImages = [
+
+"https://i.postimg.cc/2ShrBfF1/002047ab-7b4f-4a20-8bbd-87dcfdf0b83d.jpg",
+"https://i.postimg.cc/Jh8mNdP2/01042674-9d9a-4311-b08a-4cdcf7a5457d.jpg",
+"https://i.postimg.cc/hPJScmX9/03ba307f-b770-4f38-a44d-d633b7e58acd.jpg",
+"https://i.postimg.cc/MGwx7rdB/046280ca-15b7-4b53-9431-602239fa33fd.jpg",
+"https://i.postimg.cc/wTS9vBJd/051fec79-ab84-4e94-8c36-6cb2493560ba.jpg",
+"https://i.postimg.cc/BvC3McVp/06893983-e199-41d3-bcf7-85b51c4d8bcb.jpg",
+"https://i.postimg.cc/TYZTwPbj/08b70efe-e3e1-4138-a38e-48be1ca35b7f.jpg",
+"https://i.postimg.cc/X7ZV45rj/0aca99ed-556d-4dd2-bb88-c81218c279d1.jpg",
+"https://i.postimg.cc/15g9sF8t/0ddd10c1-78be-4f09-b1b7-ff2759e8ab0c.jpg",
+"https://i.postimg.cc/ncsHpmXV/0ea0187f-1ad3-40a8-a6c1-2cbad042ecf7.jpg",
+"https://i.postimg.cc/CLZFS8RK/0ec37d0d-6399-469e-bd32-0a38e3658814.jpg",
+"https://i.postimg.cc/WbD2TZdd/0edaa4a6-f1a5-4246-85f1-c207c34373f7.jpg",
+"https://i.postimg.cc/jdWstfD2/0f7e400b-397e-4882-a843-1e91618ab8b6.jpg",
+"https://i.postimg.cc/fbvsBjr8/10279570-788c-4cdf-a19a-e269f0d4a162.jpg",
+"https://i.postimg.cc/W1gTJP6v/137fa7f2-ec30-41dc-afca-f126ce76d77c.jpg",
+"https://i.postimg.cc/J49RnhX2/14e8d61d-6056-4fac-8971-837ef5672415.jpg",
+"https://i.postimg.cc/P5YT8kzH/158d0386-b0ba-4e95-a463-ae2464c67b07.jpg",
+"https://i.postimg.cc/SK4q6tDC/170273ac-7e61-4e86-90e0-6fbda26ca7fa.jpg",
+"https://i.postimg.cc/8CGDRnth/180456c1-7e7b-4ed3-b9e9-6a29fa6cca60.jpg",
+"https://i.postimg.cc/K8BxgyrF/195e7d81-8afa-4b38-b6c1-acc7b74a4dd0.jpg",
+"https://i.postimg.cc/DyW2nGSm/1c3587ef-c498-46ec-a5b6-23ecd4ae5ddd.jpg",
+"https://i.postimg.cc/ncsHpmXj/1c4476a4-614b-4902-9d0d-0dfed83eab73.jpg",
+"https://i.postimg.cc/gkwYmhxZ/1e3b4c4f-cdc6-4725-a09c-bbfbf8c0c062.jpg",
+"https://i.postimg.cc/gkwYmhxh/1fe0c4a7-9aca-4dcd-8b1a-57a23985d305.jpg",
+"https://i.postimg.cc/431GBbS1/2113309d-0a37-4293-8947-46ac4c92994e.jpg",
+"https://i.postimg.cc/yYw7dNR2/21dda8a2-d496-483d-98fc-9f25cc0fea65.jpg",
+"https://i.postimg.cc/DwLnbKdJ/2367c1b8-4e42-4a37-8a2e-cac74086bdce.jpg",
+"https://i.postimg.cc/yYw7dNRw/23f7b2dc-2741-4ea7-8b47-7db0fd188a40.jpg",
+"https://i.postimg.cc/rFvqmp4B/23f8a95c-8a1c-4273-b913-79f3591a4c62.jpg",
+"https://i.postimg.cc/CK0YG6mR/24253e21-73c1-4a1a-93dd-1b3c2259bf21.jpg",
+"https://i.postimg.cc/m20TDrMx/26dd13aa-df3d-42e5-8e35-d5cac5bc1803.jpg",
+"https://i.postimg.cc/Jh8mNdPN/281678c7-795d-4246-af57-230f0262fa3c.jpg",
+"https://i.postimg.cc/zX9qBfWY/28a44bf6-0b94-494c-9b8a-0a2203a964b6.jpg",
+"https://i.postimg.cc/fT3wDdVX/2d28db74-e9ef-45eb-85ea-2a22e32dc1dc.jpg",
+"https://i.postimg.cc/PrLtTDC1/2d816ddd-1869-4e8c-9a17-9ccb9cf5a858.jpg",
+"https://i.postimg.cc/rwxMtLCt/3126f606-97c7-43fe-b0d0-9046d41e90e6.jpg",
+"https://i.postimg.cc/rp9TQCPh/33254096-173c-453b-8707-6ee37ec32259.jpg",
+"https://i.postimg.cc/hPJScmXb/3c12e2ff-acbb-442d-93d5-c479e464413e.jpg",
+"https://i.postimg.cc/15g9sF80/3caccfb2-13ae-420d-a093-1d82d6f91ca5.jpg",
+"https://i.postimg.cc/3JyKYGkF/3de1ead1-9552-4c7c-bc5e-4fbf54ffbdd6.jpg",
+"https://i.postimg.cc/fT3wDdVC/3f4b927d-708f-4e9c-855e-fee8a6275730.jpg",
+"https://i.postimg.cc/nLxZ4w0w/4037419d-291e-44ab-8527-d2c46ad8b4cb.jpg",
+"https://i.postimg.cc/t4WpVHt9/404d3a0c-3d77-4ab1-997a-280134c22cc9.jpg",
+"https://i.postimg.cc/BnH41Gc4/410f73b0-8988-4041-bed2-ea3b9ff23e86.jpg",
+"https://i.postimg.cc/pLzRntY2/434b9d6f-773c-4e8b-9178-187635bb1b66.jpg",
+"https://i.postimg.cc/JzZMBWch/483e56cb-4200-41d8-bd29-3f32e45fa83a.jpg",
+"https://i.postimg.cc/hG0npb5p/48452473-5e4b-4c76-8f79-a9658f968fdc.jpg",
+"https://i.postimg.cc/ncsHpmX0/4b426005-9bcc-4df8-a695-0c823f896808.jpg",
+"https://i.postimg.cc/wTt6gN1F/4de4c7fd-afaf-4508-8864-be110f1b6b4c.jpg",
+"https://i.postimg.cc/WbQs34rV/51b92422-04b8-49b3-8daa-2f8bd2f4d605.jpg",
+"https://i.postimg.cc/GmGds1Jy/5243f1db-212d-4101-b81e-cf111fbcf277.jpg",
+"https://i.postimg.cc/yYw7dN9H/52b98aee-e3a1-485f-8d3a-d9e20ca3792a.jpg",
+"https://i.postimg.cc/RV3M4tWg/5b2c00c6-b755-4a0e-880e-eea14d558d27.jpg",
+"https://i.postimg.cc/5NHxbzXP/5eb4cfa5-2f29-4605-afe8-1d3c964d188c.jpg",
+"https://i.postimg.cc/qM9pR7np/60a8f2ec-8915-4060-acd0-ad5fdfb2f1b4.jpg",
+"https://i.postimg.cc/HsfTxL5p/62ba68a7-aca4-464f-8179-b1d7e0bb142b.jpg",
+"https://i.postimg.cc/HkXd7C45/6674ef6f-8d81-4071-90b8-3487c1616e5b.jpg",
+"https://i.postimg.cc/ZK1JRq34/66a272b2-3820-4505-b646-f3cb8d4c1b22.jpg",
+"https://i.postimg.cc/XYd4y0cN/693ca87e-1df7-4218-8337-81d495d8944f.jpg",
+"https://i.postimg.cc/fbsZcgB7/720333f2-cb5b-4084-82c4-8c63c6cdb809.jpg",
+"https://i.postimg.cc/dVrwTKmt/720c6c22-493e-4cf0-b1bf-1453cc86d02f.jpg",
+"https://i.postimg.cc/RVjvF0f9/73dd7aa2-14d7-4406-b156-f6e6b0afa7be.jpg",
+"https://i.postimg.cc/rwxMtLCx/7437d4e9-93ab-4e01-8f68-aff21ebc0f9a.jpg",
+"https://i.postimg.cc/yNKBmrvW/7441abbb-47b3-4860-ba73-82b293c76695.jpg",
+"https://i.postimg.cc/jSPtJr6p/75a0689e-9cd8-4ed6-a5c3-185310f031d9.jpg",
+"https://i.postimg.cc/Vknmbc93/77da432b-2ce8-4f9b-918c-f1097c2997d8.jpg",
+"https://i.postimg.cc/nhBpQtY8/79a6d55c-d7a4-4b5e-8d2a-ff9bc015d2f4.jpg",
+"https://i.postimg.cc/m20TDr9Q/7c117c1a-350a-43d7-bfe4-5c47f362bf85.jpg",
+"https://i.postimg.cc/xTW9Cdmv/7d463b47-ac0b-4002-a8a4-6076eb992751.jpg",
+"https://i.postimg.cc/SK4q6tD5/817192b0-3d2d-4069-b0e0-8e6f065f3a05.jpg",
+"https://i.postimg.cc/SxCkzpLH/84ba2848-ef62-43ea-b9eb-3fb46400518d.jpg",
+"https://i.postimg.cc/W1gTJP63/859b078b-ce2a-4321-994d-cbee2efd00b9.jpg",
+"https://i.postimg.cc/kgKqtdFW/8715c327-710e-437c-9223-05d97af83173.jpg",
+"https://i.postimg.cc/YqJt9SFz/8b832eb9-e000-4ff7-85da-9990268a1e92.jpg",
+"https://i.postimg.cc/ZK1JRqNL/8d6474de-450b-4f00-b602-25b11005e5ea.jpg",
+"https://i.postimg.cc/KYbFPsJ3/9005dc02-33f8-461b-877f-fa37a604f3e9.jpg",
+"https://i.postimg.cc/8zMNrVBg/90aba62c-2ca9-4a50-a9e6-f01d1f87e44c.jpg",
+"https://i.postimg.cc/BnH41Gcb/920b023b-5944-4e79-a912-93d12053ae66.jpg",
+"https://i.postimg.cc/bvP8xF32/9461f9b9-7d25-468e-a732-7c9b06eb6123.jpg",
+"https://i.postimg.cc/JzZMBWct/983aa98c-9339-4c67-8a38-932b9b4195a5.jpg",
+"https://i.postimg.cc/NfWQM0XD/9cfc99e3-0555-486f-a629-73ee116ffb9a.jpg",
+"https://i.postimg.cc/PrBdxqD6/9d4505a5-f964-4da8-8a19-1b64115208c0.jpg",
+"https://i.postimg.cc/9FvcMf91/9d4fe3ce-abe3-4a1b-947b-1a1ee49179bb.jpg",
+"https://i.postimg.cc/vHpGBmn3/9dccdf80-db07-4b62-ac38-4fab4aa25e28.jpg",
+"https://i.postimg.cc/SNwmsK9T/9f023020-0276-4fc6-94a8-491b5f4d992d.jpg",
+"https://i.postimg.cc/rp9TQCPb/a24df46a-4471-4d4d-a50c-850be19ebf14.jpg",
+"https://i.postimg.cc/d09F4mxp/a286bb49-504d-4293-aced-cf84cf81ac48.jpg",
+"https://i.postimg.cc/5tmJnqRK/a4fb5ed5-b9b2-4b6c-8056-6e7bad24d0e4.jpg",
+"https://i.postimg.cc/8CbGtB0n/a86da21c-20e6-4b47-81f2-c89d9035d6ae.jpg",
+"https://i.postimg.cc/MGYwdbFF/a9ffff68-2d61-47b6-8c23-58a045f1abb1.jpg",
+"https://i.postimg.cc/yNTKvXb2/aa24214a-7010-423b-b4b7-3bb91e346198.jpg",
+"https://i.postimg.cc/MGYwdbFC/aadc60cb-a236-42b1-8e95-fed3bc8f8a8c.jpg",
+"https://i.postimg.cc/k5yCfFH3/b0eea370-6537-48ad-a324-6c35f73d8502.jpg",
+"https://i.postimg.cc/zfkN0SQJ/b4377fb9-f8f8-4c07-b8d7-d64d021ecbaf.jpg",
+"https://i.postimg.cc/9fB2Jtk3/b4e60d07-68f5-4dd8-8adb-6cd5933b0544.jpg",
+"https://i.postimg.cc/vmvy3LKy/b7cc7e9f-eb4c-41f1-b1a2-ca54943ff681.jpg",
+"https://i.postimg.cc/pdBvqYSR/b859dc35-7b61-48df-80bd-7740a279b6bb.jpg",
+"https://i.postimg.cc/TPcxCqsG/b8d18e2a-74f4-4cef-b034-d55db8e2054c.jpg",
+"https://i.postimg.cc/nL1x0YWF/bb968539-a2fd-4424-ba40-dab5ccd6fb8c.jpg",
+"https://i.postimg.cc/QMqD0kzx/bbaff5de-4171-4509-8ef0-a298a1ab2d74.jpg",
+"https://i.postimg.cc/YSx7bfPC/bc1a9d0d-fed7-43e8-93de-a66848715d39.jpg",
+"https://i.postimg.cc/KY5bJrWY/bc6ac3cc-a1d0-4a3a-a93b-5f24f7904ca5.jpg",
+"https://i.postimg.cc/pTXH75NM/be7a4e08-694d-4073-8ed8-e5c2696d1ecf.jpg",
+"https://i.postimg.cc/Y9qHVLcr/c2302524-6fc1-4c7a-9887-05b52af2c5cb.jpg",
+"https://i.postimg.cc/ydYH53qY/c36508d0-59fa-49d3-b797-9c7479d3b293.jpg",
+"https://i.postimg.cc/HxsgK8GC/c4a94ed9-90ff-44cc-80f5-0b28c1b18ee7.jpg",
+"https://i.postimg.cc/G2hCNT0C/c4b2409b-2cea-4f90-9b3c-3664dfc267db.jpg",
+"https://i.postimg.cc/FRs4qktm/c60f7a10-4bd8-474a-85e9-c84237b2c113.jpg",
+"https://i.postimg.cc/268DJLpC/c8360d34-a01e-4c62-8223-9f0a05d1be26.jpg",
+"https://i.postimg.cc/zBXrMHmN/c8d857df-5dba-4aca-98c2-11d906738bdb.jpg",
+"https://i.postimg.cc/zBXrMHmD/c9779ede-3048-4939-aad8-19c0605cc880.jpg",
+"https://i.postimg.cc/FRs4qktz/cade3b4d-7d93-4866-a65a-ef566692594b.jpg",
+"https://i.postimg.cc/RFVB8JrF/caf94c3b-cd14-48ab-8443-3d82d71c99e3.jpg",
+"https://i.postimg.cc/50NVGQc6/ce60f052-dc10-45e9-b833-6b77024d8231.jpg",
+"https://i.postimg.cc/HxsgK8Gr/ce9056f7-af35-41ea-9aad-4a537fbd1514.jpg",
+"https://i.postimg.cc/DZyTD4VL/d396b330-54d6-4f72-bb2d-a2f5f76a8a01.jpg",
+"https://i.postimg.cc/ZRKSgvkd/d3d0396e-08be-41bb-b625-395760db62bd.jpg",
+"https://i.postimg.cc/G2hCNT0D/d7a6abb9-1af5-4ca4-af60-af94beea9b24.jpg",
+"https://i.postimg.cc/LX6p7gdz/d9752591-3d5a-4174-aa13-1526837e6c9a.jpg",
+"https://i.postimg.cc/hjyBq4gz/db8b3524-4801-4a85-8845-f73c45e46f0d.jpg",
+"https://i.postimg.cc/Qt43rNsW/dbf612aa-a749-4adb-b25c-cc21eeb34c15.jpg",
+"https://i.postimg.cc/j5db9nVQ/download.jpg",
+"https://i.postimg.cc/4dLgT4Zp/e30dc306-6262-4a10-97d9-16513c655fb3.jpg",
+"https://i.postimg.cc/1tCQZRPF/e3d3012f-7bda-43cd-bbc8-8d1fce4fab6a.jpg",
+"https://i.postimg.cc/j5gbrqKH/e48a6078-99f9-42bf-b552-5637d2546492.jpg",
+"https://i.postimg.cc/fL2NhWZj/e62d0176-056f-4c92-b8a4-7e0bcacb18cb.jpg",
+"https://i.postimg.cc/XJHb0N3k/e90c87ee-590d-4956-9f8d-cb8773e35341.jpg",
+"https://i.postimg.cc/NMJcwGY4/e921c966-4499-40d7-86e5-7eb5d578f185.jpg",
+"https://i.postimg.cc/Px3jkfhS/edafd7a6-385d-46ca-9493-7f749ce6ec58.jpg",
+"https://i.postimg.cc/xCx2SjYF/ee358ea0-9bfb-43b9-85b4-4fee082a5b81.jpg",
+"https://i.postimg.cc/pTGHtVxG/ee68f85b-fd27-4ca8-abc8-3f731077ffa2.jpg",
+"https://i.postimg.cc/LXCpM4Rw/ef9b24bf-8b5d-45da-84b6-5c1a43d01c15.jpg",
+"https://i.postimg.cc/507VM91h/efa05d69-85b5-45b3-ac26-a504528c3ae9.jpg",
+"https://i.postimg.cc/nrXtV8cP/f47351eb-8305-45dc-b0f4-be2c5aaf7123.jpg",
+"https://i.postimg.cc/1X8ZRx5W/f56d79b0-12ee-479e-a84b-853436261d8b.jpg",
+"https://i.postimg.cc/tTSjHRp0/f6c7570d-879f-4024-bd93-5ae502ecd9be.jpg",
+"https://i.postimg.cc/ZnWhYkKg/f70832cc-2ae1-4efe-a6ef-a90431664874.jpg",
+"https://i.postimg.cc/J0sW7w4Y/f73e19cb-8595-4b6b-8bfc-e778946c8b18.jpg",
+"https://i.postimg.cc/fyVhW4Rn/f7580792-d442-459f-872b-a7dcb5a8b057.jpg",
+"https://i.postimg.cc/vBqsd8bF/f8f1647f-2588-4dca-9041-75380520c518.jpg",
+"https://i.postimg.cc/qRbTdB4H/f8f2ead9-4fec-49af-87cf-3ad7cd972d56.jpg",
+"https://i.postimg.cc/rsDLy6w2/fb433a89-7bf3-4399-a976-a83d3e759c53.jpg",
+"https://i.postimg.cc/x8XSjr1Q/fba9824d-17c6-4b24-be6b-960211669450.jpg",
+"https://i.postimg.cc/Xqr0NMYV/fbdec80d-b4e1-4e09-b749-984e32cc7d6e.jpg"
+
+];
+
+
+/* =========================================================
+   BUILD GALLERY
+========================================================= */
+
+const galleryContainer =
+    document.getElementById(
+        "galleryContainer"
+    );
+
+
+galleryImages.forEach(
+    (src,index)=>{
+
+    const item =
+        document.createElement("div");
+
+    item.className =
+        "gallery-item";
+
+
+    const img =
+        document.createElement("img");
+
+    img.src =
+        src;
+
+    img.alt =
+        "Taste of Lanka Gallery " +
+        (index + 1);
+
+    img.loading =
+        "lazy";
+
+    img.decoding =
+        "async";
+
+
+    const icon =
+        document.createElement("span");
+
+    icon.textContent =
+        "⌕";
+
+
+    item.appendChild(img);
+
+    item.appendChild(icon);
+
+
+    item.addEventListener(
+        "click",
+        ()=>{
+            openLightbox(src);
+        }
+    );
+
+
+    galleryContainer.appendChild(item);
+
+});
+
+
+/* =========================================================
+   LIGHTBOX
+========================================================= */
+
+function openLightbox(src){
+
+    document
+        .getElementById("lightboxImage")
+        .src =
+        src;
+
+
+    document
+        .getElementById("lightbox")
+        .classList
+        .add("show");
+
+
+    document.body.style.overflow =
+        "hidden";
+
+}
+
+
+function closeLightbox(event){
+
+    if(
+
+        event.target.id ===
+        "lightbox"
+
+        ||
+
+        event.target.classList
+            .contains(
+                "lightbox-close"
+            )
+
+    ){
+
+        document
+            .getElementById("lightbox")
+            .classList
+            .remove("show");
+
+
+        document.body.style.overflow =
+            "";
+
+    }
+
+}
+
+
+/* =========================================================
+   ESC KEY
+========================================================= */
+
+document.addEventListener(
+    "keydown",
+    function(e){
+
+    if(e.key === "Escape"){
+
+        closeOrder();
+
+
+        document
+            .getElementById("lightbox")
+            .classList
+            .remove("show");
+
+
+        document.body.style.overflow =
+            "";
+
+    }
+
+});
+
+
+/* =========================================================
+   IMAGE ERROR HANDLING
+========================================================= */
+
+document.addEventListener(
+    "error",
+    function(e){
+
+    if(
+        e.target.tagName ===
+        "IMG"
+    ){
+
+        e.target.style.background =
+            "linear-gradient(135deg,#21140f,#100a07)";
+
+    }
+
+},
+true);
+
+</script>
+
+</body>
+</html>
